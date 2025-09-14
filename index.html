@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURVEY FORM</title>
+</head>
+<body>
+    <style>
+    
+    body{
+        background-image:url("water3.webp");
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin:0;
+        overflow:hidden;
+        
+
+    }
+    #container1{
+        text-align: center;
+        color:whitesmoke;
+    }
+    .container{
+     
+      background-color: white;
+      max-width: 700px;
+      margin: auto;
+      padding: 25px 30px;
+      border-radius: 8px;
+      
+     
+    }
+    #submit{
+        background-color: rgb(23, 91, 147);
+        color:white
+    }
+    td.label-col{
+      
+      text-align: right;
+      padding: 10px 15px;
+      width: 40%;
+      font-size: 14px;
+    }
+    #label{
+        text-align: center;
+        margin:198px;
+    }
+    </style>
+<h2 id="container1">SURVEY FORM</h2>
+  <div class="container">
+    <form action="submit2.html">
+      <table>
+        <tr>
+            <label for="" id="label">Let us know how we can improve</label>
+          <td class="label-col"><label for="name">* Name:</label></td>
+          <td><input type="text" id="name" placeholder="Enter your name" required></td>
+        </tr>
+
+        <tr>
+          <td class="label-col"><label for="email">* Email:</label></td>
+          <td><input type="email" id="email" placeholder="Enter your Email" required></td>
+        </tr>
+
+        <tr>
+          <td  class="label-col"><label for="age">* Age:</label></td>
+          <td><input type="number" id="age" placeholder="Age" required></td>
+        </tr>
+        
+        <tr>
+            <td></td>
+          <td ><input type="file" id="file"></td>
+        </tr>
+
+        <tr>
+          <td class="label-col"><label for"">Which option best describes your current role?</label></td><br><br>
+          <td>
+            <input type="text" list="options" >
+             <datalist id="options">
+                <option value="Student">
+                <option value="Teacher">
+                <option value="Principal">
+            </datalist>
+          </td>
+        </tr>
+
+        <tr>
+          <td  class="label-col"><label for"">*How likely is that you would recommend this program to a friend? </label><br><br></td>
+          <td>
+            <input type="radio" name="recommend" value="Definitely"> Definitely <br>
+            <input type="radio" name="recommend" value="Maybe"> Maybe <br>
+            <input type="radio" name="recommend" value="Not sure"> Not sure<br>
+          </td>
+        </tr>
+
+        <tr>
+          <td  class="label-col"><label for="">what do you like most here:</label></td>
+          <td>
+            <input type="text" list="options2" placeholder="Select an option">
+             <datalist id="options2">
+                <option value="project">
+                <option value="seminar">
+                <option value="viva">
+            </datalist>
+          </td>
+        </tr>
+
+        <tr>
+          <td  class="label-col"><label for="">Things that should be improved in the future <br>(Check all that apply):</label></td>
+          <td>
+            <input type="checkbox" value="Front-end Projects"> Front-end Projects <br>
+            <input type="checkbox" value="Back-end Projects"> Back-end Projects <br>
+            <input type="checkbox" value="Data Visualization"> Data Visualization
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label-col"><label for="">Any Comments or Suggestions?</label></td>
+          <td><textarea cols="60" rows="5" placeholder="Enter your comment here..."></textarea></td>
+        </tr>
+
+        <tr>
+            <br><br>
+            <td colspan="2" style="text-align:center;">
+            <input type="submit" id="submit"><br><br>
+             </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</body>
+</html>
+
+
+
